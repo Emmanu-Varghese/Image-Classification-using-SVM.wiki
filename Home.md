@@ -14,3 +14,8 @@ Image classification tool made using python.It will Predict whether the given im
 * python 2.7
 * numpy
 * PIL
+
+## Screenshots
+
+When you run Gui-new you will see
+![](C:\Users\Emmanu\Desktop\unsorted\project report\images\gui1.jpg)
