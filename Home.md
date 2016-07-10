@@ -18,4 +18,6 @@ Image classification tool made using python.It will Predict whether the given im
 ## Screenshots
 
 When you run Gui-new you will see
-![](C:\Users\Emmanu\Desktop\unsorted\project report\images\gui1.jpg)
+![](images/gui1.JPG)
+![](images/gui2.JPG)
+![](images/gui2.JPG)
